@@ -1,0 +1,267 @@
+<!-- <html>
+<head>
+    <title>My Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        .resume {
+            width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+        p {
+            line-height: 1.6;
+        }
+        ul {
+            list-style-type: square;
+        }
+        .info {
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <center><h1>VYSHNAVI BONAMUKKALA</h1></center>
+    <p class="info">
+        Email: vyshnavis111003@gmail.com <br>
+        Phone: +91 8125314074 <br>
+        Location: Hyderabad, India
+    </p>
+
+    <h2>About Me</h2>
+    <p>
+        I am a motivated and enthusiastic student with a strong interest in 
+        software development and web technologies. I enjoy learning new skills 
+        and building simple projects to improve my knowledge.
+    </p>
+
+    <h2>Education</h2>
+    <ul>
+        <li>Bachelor’s Degree – Krishna Chaitanya Degree College</li>
+        <li>Intermediate – Sri Chaitanya Girls Junior College</li>
+        <li>SSC – Ravi High School</li>
+    </ul>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>HTML & CSS</li>
+        <li>JavaScript (Basics)</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <ul>
+        <li>Agricultural Farming</li>
+        <li>Cricket Player Cards (HTML & CSS)</li>
+    </ul>
+
+    <h2>Declaration</h2>
+    <p>
+        I hereby declare that the above information is true to the best of my knowledge.
+    </p>
+
+</div>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume | Vyshnavi Bonamukkala</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            padding: 20px;
+        }
+
+        .resume {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 15px;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            color: #2c3e50;
+        }
+
+        .header h3 {
+            font-size: 18px;
+            color: #555;
+            margin-top: 5px;
+        }
+
+        .contact {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        /* Sections */
+        .section {
+            margin-top: 25px;
+        }
+
+        .section h2 {
+            font-size: 20px;
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+        }
+
+        .section p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        /* Skills Grid */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .skill-box {
+            background: #ecf0f1;
+            padding: 8px;
+            text-align: center;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 26px;
+            }
+            .header h3 {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume">
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Vyshnavi Bonamukkala</h1>
+        <h3>Python Developer</h3>
+        <div class="contact">
+            📧 vyshnavis111003@gmail.com | 📞 8125314074 | 📍 Hyderabad,India
+        </div>
+    </div>
+
+    <!-- Career Objective -->
+    <div class="section">
+        <h2>Career Objective</h2>
+        <p>
+            Motivated and detail-oriented intern seeking an opportunity to apply my
+            web development skills in a professional environment while learning
+            and contributing to organizational growth.
+        </p>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>Bachelor of Degree</strong> – Krishna Chaitanya Degree College (2021-2024)</li>
+            <li><strong>Intermediate</strong> – Sri Chaitanya Girls Junior College(2019-2021)</li>
+            <li><strong>SSC</strong> – Ravi High School(2018-2019)</li>
+        </ul>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill-box">Python</div>
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">SQL</div>
+        </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="section">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Agricultural Farming</strong></li>
+        </ul>
+    </div>
+
+    <!-- Internship / Experience -->
+    <div class="section">
+        <h2>Internship</h2>
+        <p>
+            Long term internship at CEDAR BUSINESS SOLUTION, Chennai – dec 2023 to April 2024 
+        </p>
+    </div>
+
+    <!-- Hobbies -->
+    <div class="section">
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Reading books</li>
+            <li>Listening to music</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
+
